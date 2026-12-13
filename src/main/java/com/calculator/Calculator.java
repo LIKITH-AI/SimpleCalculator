@@ -1,5 +1,5 @@
 package com.calculator;
-
+// Testing GitHub webhook
 public class Calculator {
 	public boolean isPositive(int number) {
 	    return number > 0;
